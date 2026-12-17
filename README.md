@@ -103,7 +103,7 @@ Moderadores e administradores definem título, descrição opcional, início, t�
 
 O VOX simula um orçamento de **R$ 15.000**. Cada pessoa pode apoiar vários projetos, uma vez por projeto. A votação registra preferências e não movimenta dinheiro.
 
-| Projeto de demonstração | Custo estimado |
+| Projeto de demonstração | Custo estimado | 
 | --- | ---: |
 | Espaço de convivência | R$ 1.500 |
 | Biblioteca | R$ 2.000 |
