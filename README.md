@@ -1,5 +1,6 @@
 # VOX — Democracia Escolar
 
+**DUPLA: LUIZ EMANOEL Nº29 / LUIZ GUSTAVO Nº30
 **Sua voz transforma a escola.**
 
 O VOX é uma plataforma de participação estudantil. A comunidade pode propor melhorias para a escola, debater ideias, votar e acompanhar as decisões da administração. Uma sugestão como criar uma horta comunitária ganha uma página própria com justificativa, benefícios, discussão, votos e histórico de mudanças.
